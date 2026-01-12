@@ -1,0 +1,15 @@
+# Eclipse
+LostFoundApplication/.metadata/
+LostFoundApplication/.settings/
+LostFoundApplication/.project
+LostFoundApplication/.classpath
+
+# Node
+lostfound-front/node_modules/
+
+# Build
+LostFoundApplication/target/
+
+# OS
+Thumbs.db
+.DS_Store
